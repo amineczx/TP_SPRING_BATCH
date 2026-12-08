@@ -31,3 +31,8 @@ build/
 
 ### VS Code ###
 .vscode/
+.claude/
+CLAUDE.md
+rapport-clients.pdf
+*.log
+
